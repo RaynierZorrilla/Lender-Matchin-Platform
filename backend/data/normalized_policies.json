@@ -1,0 +1,741 @@
+[
+    {
+      "lender_name": "The Citizens Bank",
+      "program_name": "Tier 1 - General Program",
+      "min_fico": 700,
+      "min_paynet": null,
+      "min_years_in_business": 2,
+      "min_amount": null,
+      "max_amount": 75000,
+      "max_equipment_age": null,
+      "allowed_states": null,
+      "excluded_states": ["CA"],
+      "allowed_equipment_types": [
+        "class_8_truck",
+        "trailer",
+        "dump_truck",
+        "medium_duty_truck",
+        "light_duty_truck",
+        "construction_equipment",
+        "automotive_repair_equipment",
+        "janitorial_equipment",
+        "office_equipment",
+        "machine_tools",
+        "restaurant_equipment",
+        "material_handling_equipment",
+        "commercial_lawn_turf_equipment",
+        "farm_equipment",
+        "audio_visual_equipment",
+        "medical_equipment"
+      ],
+      "excluded_industries": [
+        "cannabis"
+      ],
+      "extra_rules": {
+        "relationship_exposure_type": "all_in",
+        "homeownership_required": true,
+        "requires_personal_guarantee_for_owners_10_percent_or_more": true,
+        "cdl_required_if_applicable": true,
+        "max_credit_points": 10,
+        "split_to_lender_points": 1,
+        "requires_bank_statements_months": 3,
+        "bankruptcy_discharge_years": 5,
+        "non_cdl_owner_cdl_equipment_min_units": 10,
+        "gps_required_in_some_cases": true,
+        "us_citizen_required": true,
+        "restaurant_equipment_approved_franchise_only": true,
+        "not_offered_transactions": [
+          "sale_leaseback",
+          "cash_out",
+          "refinance",
+          "non_titled_private_party_equipment"
+        ],
+        "source_document": "2025 Program Guidelines UPDATED.pdf"
+      }
+    },
+    {
+      "lender_name": "The Citizens Bank",
+      "program_name": "Tier 2 - Start Up Program",
+      "min_fico": 700,
+      "min_paynet": null,
+      "min_years_in_business": null,
+      "min_amount": null,
+      "max_amount": 50000,
+      "max_equipment_age": null,
+      "allowed_states": null,
+      "excluded_states": ["CA"],
+      "allowed_equipment_types": [
+        "class_8_truck",
+        "trailer",
+        "dump_truck",
+        "medium_duty_truck",
+        "light_duty_truck",
+        "construction_equipment",
+        "automotive_repair_equipment",
+        "janitorial_equipment",
+        "office_equipment",
+        "machine_tools",
+        "restaurant_equipment",
+        "material_handling_equipment",
+        "commercial_lawn_turf_equipment",
+        "farm_equipment",
+        "audio_visual_equipment",
+        "medical_equipment"
+      ],
+      "excluded_industries": [
+        "cannabis"
+      ],
+      "extra_rules": {
+        "relationship_exposure_type": "all_in",
+        "startup_allowed": true,
+        "homeownership_required": true,
+        "max_credit_points": 7,
+        "split_to_lender_points": 1,
+        "class_a_cdl_years_required_if_trucking": 5,
+        "industry_experience_years_required_if_non_trucking": 5,
+        "requires_bank_statements_months": 3,
+        "gps_required": true,
+        "restaurant_equipment_approved_franchise_only": true,
+        "requires_personal_guarantee_for_owners_10_percent_or_more": true,
+        "not_offered_transactions": [
+          "sale_leaseback",
+          "cash_out",
+          "refinance"
+        ],
+        "source_document": "2025 Program Guidelines UPDATED.pdf"
+      }
+    },
+    {
+      "lender_name": "The Citizens Bank",
+      "program_name": "Non-Homeowner Program",
+      "min_fico": 700,
+      "min_paynet": null,
+      "min_years_in_business": 2,
+      "min_amount": null,
+      "max_amount": null,
+      "max_equipment_age": null,
+      "allowed_states": null,
+      "excluded_states": ["CA"],
+      "allowed_equipment_types": [
+        "class_8_truck",
+        "trailer",
+        "dump_truck",
+        "medium_duty_truck",
+        "light_duty_truck",
+        "construction_equipment",
+        "automotive_repair_equipment",
+        "janitorial_equipment",
+        "office_equipment",
+        "machine_tools",
+        "restaurant_equipment",
+        "material_handling_equipment",
+        "commercial_lawn_turf_equipment",
+        "farm_equipment",
+        "audio_visual_equipment",
+        "medical_equipment"
+      ],
+      "excluded_industries": [
+        "cannabis"
+      ],
+      "extra_rules": {
+        "homeownership_required": false,
+        "years_at_current_residence_required": 5,
+        "max_credit_points": 7,
+        "split_to_lender_points": 1,
+        "requires_bank_statements_months": 3,
+        "gps_required": true,
+        "restaurant_equipment_approved_franchise_only": true,
+        "not_offered_transactions": [
+          "sale_leaseback",
+          "cash_out",
+          "refinance"
+        ],
+        "source_document": "2025 Program Guidelines UPDATED.pdf"
+      }
+    },
+    {
+      "lender_name": "The Citizens Bank",
+      "program_name": "Tier 3 - Full Financials Program",
+      "min_fico": null,
+      "min_paynet": null,
+      "min_years_in_business": null,
+      "min_amount": 75000,
+      "max_amount": 1000000,
+      "max_equipment_age": null,
+      "allowed_states": null,
+      "excluded_states": ["CA"],
+      "allowed_equipment_types": [
+        "class_8_truck",
+        "trailer",
+        "dump_truck",
+        "medium_duty_truck",
+        "light_duty_truck",
+        "construction_equipment",
+        "automotive_repair_equipment",
+        "janitorial_equipment",
+        "office_equipment",
+        "machine_tools",
+        "restaurant_equipment",
+        "material_handling_equipment",
+        "commercial_lawn_turf_equipment",
+        "farm_equipment",
+        "audio_visual_equipment",
+        "medical_equipment"
+      ],
+      "excluded_industries": [
+        "cannabis"
+      ],
+      "extra_rules": {
+        "requires_full_financials": true,
+        "manual_underwriting": true,
+        "applies_to_deals_not_fitting_tier_1_or_tier_2": true,
+        "restaurant_equipment_approved_franchise_only": true,
+        "not_offered_transactions": [
+          "sale_leaseback",
+          "cash_out",
+          "refinance"
+        ],
+        "source_document": "2025 Program Guidelines UPDATED.pdf"
+      }
+    },
+    {
+        "lender_name": "Falcon Equipment Finance",
+        "program_name": "Standard Program",
+      
+        "min_fico": 680,
+        "min_paynet": 660,
+        "min_years_in_business": 3,
+      
+        "min_amount": 15000,
+        "max_amount": 350000,
+      
+        "max_equipment_age": null,
+      
+        "allowed_states": null,
+      
+        "excluded_states": null,
+      
+        "allowed_equipment_types": [
+          "commercial_equipment",
+          "manufacturing_equipment",
+          "machine_tools",
+          "woodworking_equipment"
+        ],
+      
+        "excluded_industries": [],
+      
+        "extra_rules": {
+          "comparable_credit_history_percent_required": 70,
+      
+          "bankruptcy_discharge_years": 15,
+      
+          "commercial_transactions_app_only_limit": 250000,
+      
+          "manufacturing_transactions_app_only_limit": 350000,
+      
+          "existing_customer_clean_payment_history_months": 12,
+      
+          "existing_customer_additional_exposure_limit": 100000,
+      
+          "source_document": "112025 Rates - STANDARD.pdf"
+        }
+      },
+      {
+        "lender_name": "Falcon Equipment Finance",
+      
+        "program_name": "Trucking Program",
+      
+        "min_fico": 700,
+      
+        "min_paynet": 680,
+      
+        "min_years_in_business": 5,
+      
+        "min_amount": 15000,
+      
+        "max_amount": 150000,
+      
+        "max_equipment_age": 10,
+      
+        "allowed_states": null,
+      
+        "excluded_states": null,
+      
+        "allowed_equipment_types": [
+          "class_8_truck",
+          "trailer",
+          "reefer_trailer"
+        ],
+      
+        "excluded_industries": [],
+      
+        "extra_rules": {
+          "requires_ab_credit_only": true,
+      
+          "minimum_operating_trucks": 5,
+      
+          "reefer_trailer_max_age_years": 7,
+      
+          "requires_paynet_masterscore": true,
+      
+          "trucking_logging_app_only_limit": 150000,
+      
+          "source_document": "112025 Rates - STANDARD.pdf"
+        }
+      },
+      {
+        "lender_name": "Advantage+ Financing",
+        "program_name": "Broker ICP - Non-Trucking Applications",
+      
+        "min_fico": 680,
+        "min_paynet": null,
+        "min_years_in_business": 3,
+      
+        "min_amount": 10000,
+        "max_amount": 75000,
+      
+        "max_equipment_age": null,
+      
+        "allowed_states": null,
+        "excluded_states": null,
+      
+        "allowed_equipment_types": null,
+      
+        "excluded_industries": [
+          "trucking"
+        ],
+      
+        "extra_rules": {
+          "startup_allowed": true,
+          "startup_min_fico": 700,
+      
+          "industry_experience_years_required": 3,
+      
+          "down_payment_percent_required": 10,
+          "startup_additional_security_deposit_percent": 10,
+      
+          "no_collateral_age_restrictions": true,
+          "no_vehicle_mileage_restrictions": true,
+      
+          "max_term_months": 60,
+      
+          "may_require_bank_statements_months": 4,
+          "may_require_personal_financial_statement_for_guarantors": true,
+      
+          "tax_returns_not_required_if_business_2_plus_years_unless_weak_credit": true,
+      
+          "no_bankruptcies": true,
+          "no_judgments": true,
+          "no_foreclosures": true,
+          "no_repossessions": true,
+          "no_tax_liens": true,
+          "no_collections_or_chargeoffs_past_years": 3,
+      
+          "preferred_trade_history_years": 7,
+          "preferred_comparable_credit_percent": 80,
+          "preferred_secondary_income_source": true,
+      
+          "us_citizen_required": true,
+          "underwriting_call_required": true,
+      
+          "source_document": "Advantage++Broker+2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Apex Commercial Capital",
+        "program_name": "Standard Pricing - A Tier",
+        "min_fico": 700,
+        "min_paynet": 660,
+        "min_years_in_business": 5,
+        "min_amount": 10000,
+        "max_amount": 500000,
+        "max_equipment_age": 15,
+        "allowed_states": null,
+        "excluded_states": ["CA", "NV", "ND", "VT"],
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "aircraft",
+          "boats",
+          "atm",
+          "audio_visual",
+          "cannabis",
+          "casino_gambling",
+          "churches_nonprofits",
+          "copiers",
+          "electric_vehicles",
+          "fad_medical",
+          "furniture",
+          "kiosks",
+          "leasehold_improvements",
+          "logging",
+          "nail_salons",
+          "oil_gas",
+          "private_party_sales",
+          "sale_leasebacks",
+          "signage",
+          "tanning_beds",
+          "trucking"
+        ],
+        "extra_rules": {
+          "app_only_limit": 200000,
+          "requires_50_percent_revolving_available": true,
+          "comparable_borrowing_required_above_amount": 50000,
+          "max_soft_costs_percent": 25,
+          "deferred_payment_available_days_for_a_credit": 90,
+          "financials_required_above_amount": 200000,
+          "requires_tax_returns_or_accountant_financials_years": 2,
+          "requires_bank_statements_months": 3,
+          "source_document": "Apex EF Broker Guidelines_082725.pdf"
+        }
+      },
+      {
+        "lender_name": "Apex Commercial Capital",
+        "program_name": "Standard Pricing - B Tier",
+        "min_fico": 670,
+        "min_paynet": 650,
+        "min_years_in_business": 3,
+        "min_amount": 10000,
+        "max_amount": 250000,
+        "max_equipment_age": 15,
+        "allowed_states": null,
+        "excluded_states": ["CA", "NV", "ND", "VT"],
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "aircraft",
+          "boats",
+          "atm",
+          "audio_visual",
+          "cannabis",
+          "casino_gambling",
+          "churches_nonprofits",
+          "copiers",
+          "electric_vehicles",
+          "fad_medical",
+          "furniture",
+          "kiosks",
+          "leasehold_improvements",
+          "logging",
+          "nail_salons",
+          "oil_gas",
+          "private_party_sales",
+          "sale_leasebacks",
+          "signage",
+          "tanning_beds",
+          "trucking"
+        ],
+        "extra_rules": {
+          "app_only_limit": 100000,
+          "requires_50_percent_revolving_available": true,
+          "financials_required_above_amount": 100000,
+          "requires_tax_returns_or_accountant_financials_years": 2,
+          "requires_bank_statements_months": 3,
+          "source_document": "Apex EF Broker Guidelines_082725.pdf"
+        }
+      },
+      {
+        "lender_name": "Apex Commercial Capital",
+        "program_name": "Standard Pricing - C Tier",
+        "min_fico": 640,
+        "min_paynet": 640,
+        "min_years_in_business": 2,
+        "min_amount": 10000,
+        "max_amount": 100000,
+        "max_equipment_age": 15,
+        "allowed_states": null,
+        "excluded_states": ["CA", "NV", "ND", "VT"],
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "aircraft",
+          "boats",
+          "atm",
+          "audio_visual",
+          "cannabis",
+          "casino_gambling",
+          "churches_nonprofits",
+          "copiers",
+          "electric_vehicles",
+          "fad_medical",
+          "furniture",
+          "kiosks",
+          "leasehold_improvements",
+          "logging",
+          "nail_salons",
+          "oil_gas",
+          "private_party_sales",
+          "sale_leasebacks",
+          "signage",
+          "tanning_beds",
+          "trucking"
+        ],
+        "extra_rules": {
+          "requires_bank_statements_months": 3,
+          "source_document": "Apex EF Broker Guidelines_082725.pdf"
+        }
+      },
+      {
+        "lender_name": "Apex Commercial Capital",
+        "program_name": "A+ Pricing Guidelines",
+        "min_fico": 720,
+        "min_paynet": 670,
+        "min_years_in_business": 5,
+        "min_amount": 10000,
+        "max_amount": 500000,
+        "max_equipment_age": 5,
+        "allowed_states": null,
+        "excluded_states": ["CA", "NV", "ND", "VT"],
+        "allowed_equipment_types": [
+          "arbor_landscaping",
+          "automotive_repair",
+          "construction_equipment",
+          "commercial_industrial_cleaning",
+          "forklifts",
+          "industrial_machinery",
+          "machine_tools",
+          "medical_equipment",
+          "vocational_trucks",
+          "waste_management"
+        ],
+        "excluded_industries": [
+          "private_party_sales"
+        ],
+        "extra_rules": {
+          "app_only_limit": 200000,
+          "requires_50_percent_revolving_available": true,
+          "no_private_party_sales": true,
+          "financials_required_above_amount": 200000,
+          "requires_bank_statements_months": 3,
+          "medical_practice_must_be_5_plus_years_established": true,
+          "waste_management_no_bins_or_containers": true,
+          "source_document": "Apex EF Broker Guidelines_082725.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "Tier 1",
+        "min_fico": 725,
+        "min_paynet": 685,
+        "min_years_in_business": 3,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "acceptable_comparable_debt_examples": [
+            "single_open_account_gte_requested_amount",
+            "single_closed_account_last_12_months_gte_requested_amount",
+            "three_or_more_contracts_10k_min_with_payment_activity_last_12_months"
+          ],
+          "revolver_utilization_reviewed": true,
+          "high_personal_revolving_debt_reviewed": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "Tier 2",
+        "min_fico": 710,
+        "min_paynet": 675,
+        "min_years_in_business": 3,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "revolver_utilization_reviewed": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "Tier 3",
+        "min_fico": 700,
+        "min_paynet": 665,
+        "min_years_in_business": 2,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "revolver_utilization_reviewed": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "No PayNet - Tier 1",
+        "min_fico": 735,
+        "min_paynet": null,
+        "min_years_in_business": 5,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "paynet_not_required": true,
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "No PayNet - Tier 2",
+        "min_fico": 720,
+        "min_paynet": null,
+        "min_years_in_business": 3,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "paynet_not_required": true,
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      },
+      {
+        "lender_name": "Stearns Bank",
+        "program_name": "No PayNet - Tier 3",
+        "min_fico": 710,
+        "min_paynet": null,
+        "min_years_in_business": 2,
+        "min_amount": null,
+        "max_amount": null,
+        "max_equipment_age": null,
+        "allowed_states": null,
+        "excluded_states": null,
+        "allowed_equipment_types": null,
+        "excluded_industries": [
+          "gaming_gambling",
+          "hazmat",
+          "oil_gas",
+          "money_services_business",
+          "adult_entertainment",
+          "non_essential_use",
+          "foreign_country",
+          "no_physical_location",
+          "weapons_firearms",
+          "beauty_tanning_salons",
+          "tattoo_piercing",
+          "aesthetic",
+          "real_estate",
+          "otr_trucking",
+          "restaurants",
+          "car_wash"
+        ],
+        "extra_rules": {
+          "paynet_not_required": true,
+          "no_bankruptcy_within_years": 7,
+          "comparable_debt_required": true,
+          "source_document": "EF Credit Box 4.14.2025.pdf"
+        }
+      }
+
+  ]
